@@ -1,0 +1,3 @@
+Preset Name, Meas Start Freq, Meas End Freq, Test Start Freq, Test End Freq, Low Limit, Medium Limit, High Limit
+PBS Test,100000,125,125,100000,90,75,60
+BSA,100000,32,160,500,95,85,75
